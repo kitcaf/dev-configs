@@ -1,0 +1,10 @@
+{
+  "name": "@kitcaf/eslint-config",
+  "version": "0.0.0",
+  "description": "Shared ESLint flat config for JavaScript and TypeScript projects",
+  "type": "module",
+  "keywords": ["eslint", "eslintconfig", "typescript"],
+  "publishConfig": {
+    "access": "public"
+  }
+}
