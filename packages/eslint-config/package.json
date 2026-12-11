@@ -1,9 +1,49 @@
 {
   "name": "@kitcaf/eslint-config",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Shared ESLint flat config for JavaScript and TypeScript projects",
   "type": "module",
   "keywords": ["eslint", "eslintconfig", "typescript"],
+  "files": ["dist"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "prepack": "pnpm build",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@eslint-react/eslint-plugin": "^5.30.8",
+    "eslint": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-vue": "^10.13.0",
+    "vue-eslint-parser": "^10.5.1"
+  },
+  "peerDependenciesMeta": {
+    "@eslint-react/eslint-plugin": { "optional": true },
+    "eslint-plugin-react-hooks": { "optional": true },
+    "eslint-plugin-vue": { "optional": true },
+    "vue-eslint-parser": { "optional": true }
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.1.0",
+    "eslint-flat-config-utils": "^3.2.0",
+    "globals": "^17.15.0",
+    "typescript": "catalog:",
+    "typescript-eslint": "^8.75.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.23.9"
+  },
   "publishConfig": {
     "access": "public"
   }

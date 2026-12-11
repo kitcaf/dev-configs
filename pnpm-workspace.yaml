@@ -1,2 +1,8 @@
 packages:
   - 'packages/*'
+
+# Install framework peers explicitly when they are enabled.
+autoInstallPeers: false
+
+catalog:
+  typescript: '~6.0.0'
